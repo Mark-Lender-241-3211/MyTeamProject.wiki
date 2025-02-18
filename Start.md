@@ -1,6 +1,6 @@
 # Проект по ТМП
 ## Участники
-1. [Лендер Марк Сергеевич](https://github.com/Mark-Lender-241-3211) ![5415590479037208432 | 30](https://github.com/user-attachments/assets/8f7b5737-c804-42ec-8123-af55a0867f65)
+1. [Лендер Марк Сергеевич](https://github.com/Mark-Lender-241-3211) ![5415590479037208432 (1)](https://github.com/user-attachments/assets/d60dcd62-8517-4179-bed7-5a3820ed2ac3)
 2. [Голик Владислав Сергеевич](https://github.com/impeaone)
 3. [Неткачев Даниил Евгеньевич](https://github.com/NetkachevDaniil)
 4. [Еннер Илья Романович]()
