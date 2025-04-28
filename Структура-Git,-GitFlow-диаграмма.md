@@ -1,5 +1,5 @@
 # GitFlow диаграмма
-![Структура веток ГитХаб](https://github.com/user-attachments/assets/7724de79-1dda-449d-a866-7728ba257d89)
+![Структура веток ГитХаб](https://drive.google.com/file/d/1hr6LQRuaY5GQrv5lqFJKVyyLyEGbU3JD/view?usp=sharing)
 # Подробнее о ветках
 ## [documents](https://github.com/Mark-Lender-241-3211/MyTeamProject/tree/documents)
 Диаграммы
