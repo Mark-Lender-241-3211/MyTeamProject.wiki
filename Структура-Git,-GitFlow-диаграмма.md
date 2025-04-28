@@ -1,8 +1,8 @@
 # GitFlow диаграмма
-![Gitflow диаграмма drawio](https://github.com/user-attachments/assets/69fa8f4b-222c-43d6-9cac-096d4c6a08ff)
-d/1hr6LQRuaY5GQrv5lqFJKVyyLyEGbU3JD/view?usp=sharing)
+![Gitflow диаграмма drawio (2)](https://github.com/user-attachments/assets/82037952-8b4e-4d32-8de2-cb7e308ed65e)
 # Подробнее о ветках
-## [documents](https://github.com/Mark-Lender-241-3211/MyTeamProject/tree/documents)
+eamProject/tree/documents)
+## [documents](https://github.com/Mark-Lender-241-3211/MyT
 Диаграммы
 - Разработчик [Илья](https://github.com/Nice-Typhoon)
 ## [main](https://github.com/Mark-Lender-241-3211/MyTeamProject/tree/main)
