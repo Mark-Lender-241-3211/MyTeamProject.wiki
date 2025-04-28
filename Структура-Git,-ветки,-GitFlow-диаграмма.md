@@ -10,7 +10,7 @@
 ## [server_and_database](https://github.com/Mark-Lender-241-3211/MyTeamProject/tree/server_and_database)
 Разработка сервера, базы данных и их взаимодействия. 
 - Разработчик - [Влад](https://github.com/impeaone)
-## server_for_many_clients
+## [server_for_many_clients](https://github.com/Mark-Lender-241-3211/MyTeamProject/tree/server_for_many_clients)
 Разработка сервера, способного обрабатывать несколько клиентов одновременно 
 - Разработчик - [Марк](https://github.com/Mark-Lender-241-3211)
 ## [client_window](https://github.com/Mark-Lender-241-3211/MyTeamProject/tree/Client_Window)
