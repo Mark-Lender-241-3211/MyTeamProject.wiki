@@ -1,5 +1,5 @@
 # GitFlow диаграмма
-![Gitflow диаграмма drawio (2)](https://github.com/user-attachments/assets/82037952-8b4e-4d32-8de2-cb7e308ed65e)
+![Gitflow диаграмма drawio (2)](https://github.com/Mark-Lender-241-3211/MyTeamProject/blob/documents/Gitflow%20%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.drawio.png)
 # Подробнее о ветках
 ## [documents](https://github.com/Mark-Lender-241-3211/MyTeamProject/tree/documents)
 Диаграммы
